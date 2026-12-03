@@ -1,0 +1,36 @@
+{
+  "id": "voice-reaction-latency",
+  "name": "Reaction latency after a cue",
+  "description": "PROPOSED. Delay a listener's visible reaction by a short, character-dependent interval after the cue line ends. Not derived from footage; the interval is unmeasured.",
+  "steps": [
+    "Mark the cue (end of the speaker's last word) on the audio timeline.",
+    "Place the listener's first visible change (eye flick or head tilt) at cue plus an interval to be measured.",
+    "Make the full reaction (brow, mouth, body) follow the first change in a staggered order.",
+    "Give slower, more deliberate characters a longer interval than quick-reacting ones."
+  ],
+  "tags": ["voice", "reaction", "timing", "interaction", "proposed"],
+  "parameters": {
+    "schema": "sfm-video-skill/1",
+    "category": "voice",
+    "status": "PROPOSED",
+    "confidence": 0.2,
+    "purpose": "Make character interaction read as listening rather than simultaneous delivery.",
+    "applicable_characters": ["any pair of characters in dialogue"],
+    "observed_behavior": "none inspected",
+    "required_assets": ["recorded dialogue audio for both speakers", "listener rig with eye and head controls"],
+    "animation_parameters": "First change is an eye or head movement; the magnitude is unassumed.",
+    "timing_guidance": "Interval between cue and first reaction is UNMEASURED.",
+    "camera_lighting": "n/a",
+    "audio_sync_guidance": "Measure the cue from the audio waveform, not from a script timestamp.",
+    "prerequisites": ["dialogue audio for both characters", "eye and head controls on the listener"],
+    "known_limitations": ["Per-character interval values are not known", "Assumes both characters are in frame"],
+    "related_skills": ["voice-line-pause-beats", "anim-eye-target-tracking", "comp-dialogue-exchange"],
+    "sfm_test_status": "not_run"
+  },
+  "provenance": {
+    "source": "proposed",
+    "reference_video_ids": ["jHgZh4GV9G0", "36lSzUMBJnc", "GLlLQ3LmZWU", "Pmb0APDIIl8"],
+    "evidence": []
+  },
+  "created_at": "2026-11-17T00:00:00+00:00"
+}

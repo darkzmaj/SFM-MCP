@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "sfm-video-skill/1",
+  "title": "Reference-derived SFM animation skill",
+  "description": "A skill file is a valid sfm_mcp.skills.Skill JSON object. The extended fields live inside 'parameters' and 'provenance' (both free-form dicts in the existing schema), so existing MCP tools (skill_list, skill_get, skill_search) load these files unchanged. Top-level keys must be exactly the Skill dataclass fields.",
+  "type": "object",
+  "required": ["id", "name", "description", "steps", "tags", "parameters", "provenance", "created_at"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9_-]{0,63}$"},
+    "name": {"type": "string", "minLength": 1},
+    "description": {"type": "string", "minLength": 1},
+    "steps": {
+      "type": "array",
+      "description": "Implementation procedure, one imperative step per entry.",
+      "items": {"type": "string", "minLength": 1}
+    },
+    "tags": {"type": "array", "items": {"type": "string"}},
+    "created_at": {"type": "string"},
+    "parameters": {
+      "type": "object",
+      "required": [
+        "schema", "category", "status", "confidence", "purpose", "applicable_characters",
+        "observed_behavior", "required_assets", "animation_parameters", "timing_guidance",
+        "camera_lighting", "audio_sync_guidance", "prerequisites", "known_limitations",
+        "related_skills", "sfm_test_status"
+      ],
+      "properties": {
+        "schema": {"const": "sfm-video-skill/1"},
+        "category": {
+          "enum": ["voice", "animation", "mouth", "sound", "music", "cinematic_vfx", "misc", "composite"]
+        },
+        "status": {"enum": ["OBSERVED", "INFERRED", "PROPOSED", "TESTED"]},
+        "confidence": {"type": "number", "minimum": 0, "maximum": 1},
+        "purpose": {"type": "string", "minLength": 1},
+        "applicable_characters": {"type": "array", "items": {"type": "string"}},
+        "observed_behavior": {"type": "string", "description": "What the reference footage shows. 'none inspected' for PROPOSED skills."},
+        "required_assets": {"type": "array", "items": {"type": "string"}},
+        "animation_parameters": {"type": "string"},
+        "timing_guidance": {"type": "string"},
+        "camera_lighting": {"type": "string"},
+        "audio_sync_guidance": {"type": "string"},
+        "prerequisites": {"type": "array", "items": {"type": "string"}},
+        "known_limitations": {"type": "array", "items": {"type": "string"}},
+        "related_skills": {"type": "array", "items": {"type": "string"}},
+        "components": {"type": "array", "items": {"type": "string"}, "description": "Composite skills only: ids of component skills."},
+        "sfm_test_status": {"enum": ["not_run", "run_failed", "passed"]}
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "required": ["source", "reference_video_ids", "evidence"],
+      "properties": {
+        "source": {"enum": ["proposed", "video_analysis", "composite"]},
+        "reference_video_ids": {
+          "type": "array",
+          "description": "Videos this skill was derived from (OBSERVED/INFERRED) or should be checked against (PROPOSED candidates).",
+          "items": {"type": "string", "pattern": "^[A-Za-z0-9_-]{11}$"}
+        },
+        "evidence": {
+          "type": "array",
+          "description": "Required and non-empty for OBSERVED and INFERRED skills. Empty for PROPOSED.",
+          "items": {
+            "type": "object",
+            "required": ["video_id", "timestamp_range", "footage_inspected"],
+            "properties": {
+              "video_id": {"type": "string"},
+              "timestamp_range": {"type": "string", "pattern": "^\\d{2}:\\d{2}(:\\d{2})?-\\d{2}:\\d{2}(:\\d{2})?$"},
+              "footage_inspected": {"const": true},
+              "audio_inspected": {"type": "boolean"},
+              "note": {"type": "string"}
+            }
+          }
+        },
+        "sfm_tests": {
+          "type": "array",
+          "description": "Required and non-empty for TESTED skills.",
+          "items": {
+            "type": "object",
+            "required": ["sfm_version", "date", "script", "result"],
+            "properties": {
+              "sfm_version": {"type": "string"},
+              "date": {"type": "string"},
+              "script": {"type": "string"},
+              "result": {"type": "string"}
+            }
+          }
+        }
+      }
+    }
+  }
+}

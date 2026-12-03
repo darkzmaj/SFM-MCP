@@ -1,0 +1,37 @@
+{
+  "id": "mouth-viseme-set-mapping",
+  "name": "Viseme set mapping",
+  "description": "PROPOSED. Map speech sounds to a small, fixed set of mouth shapes (visemes) and key them from the audio. Not derived from footage; the mapping below is a generic starting point, not a validated table.",
+  "steps": [
+    "Confirm which mouth flexes or jaw controls the target rig exposes (flex names are rig-specific).",
+    "Define a small viseme set, for example closed, open-wide, rounded, spread, teeth-on-lip, and neutral.",
+    "Transcribe the line into phonemes with a tool or by hand, then assign each phoneme to a viseme.",
+    "Key visemes at the timing of each phoneme onset, holding each shape briefly before the next.",
+    "Return to neutral between phrases rather than holding the last viseme."
+  ],
+  "tags": ["mouth", "lip-sync", "phoneme", "viseme", "proposed"],
+  "parameters": {
+    "schema": "sfm-video-skill/1",
+    "category": "mouth",
+    "status": "PROPOSED",
+    "confidence": 0.15,
+    "purpose": "Give a repeatable path from dialogue audio to mouth keys.",
+    "applicable_characters": ["any character with a mouth flex or jaw rig"],
+    "observed_behavior": "none inspected",
+    "required_assets": ["dialogue audio", "phoneme transcription (tool or manual)", "rig mouth flexes or jaw controls"],
+    "animation_parameters": "Viseme-to-flex weights are UNSPECIFIED. Set per rig by eye.",
+    "timing_guidance": "Key on phoneme onsets; hold lengths are UNMEASURED.",
+    "camera_lighting": "n/a",
+    "audio_sync_guidance": "Phoneme onsets must come from the audio waveform. Typed transcripts alone are not enough to judge timing.",
+    "prerequisites": ["mouth flexes or jaw controls on the rig", "accurate phoneme timing source"],
+    "known_limitations": ["Viseme table is generic and unvalidated", "No reference footage has been inspected to confirm mouth-shape choices", "Flex names differ between character models"],
+    "related_skills": ["mouth-jaw-open-close-transition", "comp-dialogue-exchange"],
+    "sfm_test_status": "not_run"
+  },
+  "provenance": {
+    "source": "proposed",
+    "reference_video_ids": ["jHgZh4GV9G0", "36lSzUMBJnc", "GLlLQ3LmZWU", "Pmb0APDIIl8"],
+    "evidence": []
+  },
+  "created_at": "2026-11-17T00:00:00+00:00"
+}

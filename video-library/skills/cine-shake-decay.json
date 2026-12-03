@@ -1,0 +1,36 @@
+{
+  "id": "cine-shake-decay",
+  "name": "Camera shake with decay",
+  "description": "PROPOSED. Add a short, decaying camera shake on a hit or explosion so impact registers without obscuring the action. Not derived from footage.",
+  "steps": [
+    "Mark the impact frame and the sound onset for the event.",
+    "Key a small rotational and positional offset on the camera at the impact frame.",
+    "Decay the offset over a short window using an ease-out curve, with no hard stop.",
+    "Use a different noise pattern per axis so the shake does not look like a single oscillation."
+  ],
+  "tags": ["cinematic", "camera", "shake", "impact", "vfx", "proposed"],
+  "parameters": {
+    "schema": "sfm-video-skill/1",
+    "category": "cinematic_vfx",
+    "status": "PROPOSED",
+    "confidence": 0.2,
+    "purpose": "Make impacts feel physical without hiding the subject.",
+    "applicable_characters": ["any character or prop struck by a hit or explosion"],
+    "observed_behavior": "none inspected",
+    "required_assets": ["camera with keyable transform", "impact sound effect"],
+    "animation_parameters": "Shake amplitude and decay length are UNMEASURED. Keep the amplitude small in close-ups.",
+    "timing_guidance": "Decay window is a proposal. Tune in the timeline against the impact sound.",
+    "camera_lighting": "Camera offset only. Do not change focal length during the shake.",
+    "audio_sync_guidance": "Start the shake on the impact sound's onset.",
+    "prerequisites": ["impact frame identified", "camera transform keyable"],
+    "known_limitations": ["No measured shake profile", "Shake can read as a rendering fault if too large or too fast"],
+    "related_skills": ["sound-impact-offset-delay", "comp-combat-exchange"],
+    "sfm_test_status": "not_run"
+  },
+  "provenance": {
+    "source": "proposed",
+    "reference_video_ids": ["C4cfo0f88Ug", "6aLjwVVNq4s", "apO1Vr3-tiY", "Pmb0APDIIl8", "ys9gKn1fqro", "E2zw44B7ztU", "QsMpFrkuQ9g"],
+    "evidence": []
+  },
+  "created_at": "2026-11-17T00:00:00+00:00"
+}

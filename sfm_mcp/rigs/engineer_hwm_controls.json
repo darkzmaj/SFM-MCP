@@ -1,0 +1,162 @@
+[
+ {
+  "name": "ScalpD",
+  "default": "stereo L=0.500 R=0.500",
+  "default_value": 0.5
+ },
+ {
+  "name": "OuterSquint",
+  "default": "stereo L=0.000 R=0.000",
+  "default_value": 0.0
+ },
+ {
+  "name": "BrowInV",
+  "default": "stereo L=0.000 R=0.000",
+  "default_value": 0.0
+ },
+ {
+  "name": "Frown",
+  "default": "stereo L=0.000 R=0.000",
+  "default_value": 0.0
+ },
+ {
+  "name": "NoseV",
+  "default": "stereo L=0.500 R=0.500",
+  "default_value": 0.5
+ },
+ {
+  "name": "NostrilFlare",
+  "default": "stereo L=0.500 R=0.500",
+  "default_value": 0.5
+ },
+ {
+  "name": "CheekV",
+  "default": "stereo L=0.000 R=0.000",
+  "default_value": 0.0
+ },
+ {
+  "name": "CheekH",
+  "default": "stereo L=0.500 R=0.500",
+  "default_value": 0.5
+ },
+ {
+  "name": "JawD",
+  "default": "0.500",
+  "default_value": 0.5
+ },
+ {
+  "name": "JawH",
+  "default": "0.500",
+  "default_value": 0.5
+ },
+ {
+  "name": "JawV",
+  "default": "0.500",
+  "default_value": 0.5
+ },
+ {
+  "name": "LipsV",
+  "default": "stereo L=0.500 R=0.500",
+  "default_value": 0.5
+ },
+ {
+  "name": "LipUpV",
+  "default": "stereo L=0.500 R=0.500",
+  "default_value": 0.5
+ },
+ {
+  "name": "LipLoV",
+  "default": "stereo L=0.500 R=0.500",
+  "default_value": 0.5
+ },
+ {
+  "name": "Smile",
+  "default": "stereo L=0.000 R=0.000",
+  "default_value": 0.0
+ },
+ {
+  "name": "multi_Smile",
+  "default": "0.500",
+  "default_value": 0.5
+ },
+ {
+  "name": "Platysmus",
+  "default": "stereo L=0.000 R=0.000",
+  "default_value": 0.0
+ },
+ {
+  "name": "FoldLipUp",
+  "default": "stereo L=0.500 R=0.500",
+  "default_value": 0.5
+ },
+ {
+  "name": "FoldLipLo",
+  "default": "stereo L=0.500 R=0.500",
+  "default_value": 0.5
+ },
+ {
+  "name": "PuckerLipUp",
+  "default": "stereo L=0.000 R=0.000",
+  "default_value": 0.0
+ },
+ {
+  "name": "PuckerLipLo",
+  "default": "stereo L=0.000 R=0.000",
+  "default_value": 0.0
+ },
+ {
+  "name": "LipCnrTwst",
+  "default": "stereo L=0.000 R=0.000",
+  "default_value": 0.0
+ },
+ {
+  "name": "Dimple",
+  "default": "stereo L=0.000 R=0.000",
+  "default_value": 0.0
+ },
+ {
+  "name": "PuffLipUp",
+  "default": "stereo L=0.000 R=0.000",
+  "default_value": 0.0
+ },
+ {
+  "name": "PuffLipLo",
+  "default": "stereo L=0.000 R=0.000",
+  "default_value": 0.0
+ },
+ {
+  "name": "PuffLips",
+  "default": "0.000",
+  "default_value": 0.0
+ },
+ {
+  "name": "TongueD",
+  "default": "0.500",
+  "default_value": 0.5
+ },
+ {
+  "name": "TongueH",
+  "default": "0.500",
+  "default_value": 0.5
+ },
+ {
+  "name": "TongueV",
+  "default": "0.500",
+  "default_value": 0.5
+ },
+ {
+  "name": "TongueCurl",
+  "default": "0.500",
+  "default_value": 0.5
+ },
+ {
+  "name": "TongueFunnel",
+  "default": "0.000",
+  "default_value": 0.0
+ },
+ {
+  "name": "TongueWidth",
+  "default": "0.500",
+  "default_value": 0.5
+ }
+]

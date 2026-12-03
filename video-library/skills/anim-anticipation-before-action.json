@@ -1,0 +1,36 @@
+{
+  "id": "anim-anticipation-before-action",
+  "name": "Anticipation before an action",
+  "description": "PROPOSED. Add a short counter-motion before a strong action (swing, jump, throw, fire) so the action reads. Not derived from footage.",
+  "steps": [
+    "Identify the action's main motion and its direction.",
+    "Key a brief counter-motion in the opposite direction before the action starts (wind-up).",
+    "Hold the wind-up pose for a short beat so the viewer can read it.",
+    "Release into the action with the wind-up's momentum carried into the main motion."
+  ],
+  "tags": ["animation", "anticipation", "combat", "action", "proposed"],
+  "parameters": {
+    "schema": "sfm-video-skill/1",
+    "category": "animation",
+    "status": "PROPOSED",
+    "confidence": 0.2,
+    "purpose": "Make an action readable before it happens.",
+    "applicable_characters": ["any character performing a strong action"],
+    "observed_behavior": "none inspected",
+    "required_assets": ["character rig with full-body controls", "reference pose set, optional"],
+    "animation_parameters": "Wind-up depth and hold length are UNMEASURED. Expressed as a fraction of the action, to be tuned.",
+    "timing_guidance": "Hold length is a proposal and is not validated.",
+    "camera_lighting": "n/a",
+    "audio_sync_guidance": "Align the release with the impact sound or the nearest audible onset.",
+    "prerequisites": ["the action's start and impact frames are defined"],
+    "known_limitations": ["Over-anticipation can read as a stall", "Values must be tuned per character"],
+    "related_skills": ["anim-head-turn-with-overshoot", "comp-combat-exchange"],
+    "sfm_test_status": "not_run"
+  },
+  "provenance": {
+    "source": "proposed",
+    "reference_video_ids": ["GLlLQ3LmZWU", "Pmb0APDIIl8", "ggzikAPENqg", "ys9gKn1fqro", "E2zw44B7ztU", "QsMpFrkuQ9g"],
+    "evidence": []
+  },
+  "created_at": "2026-11-17T00:00:00+00:00"
+}

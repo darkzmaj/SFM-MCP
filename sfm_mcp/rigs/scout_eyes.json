@@ -1,0 +1,11 @@
+{
+  "class": "scout",
+  "method": "Visual calibration from close-up renders of eyes_rightleft / eyes_updown sweeps (renders/out/eye_sweep.png), hwm Scout, 2026-11-18. Not derived from anatomical angles.",
+  "finding": "eyes_updown = 0.5 (the control default) leaves the irises LOW in the eyes (dead stare, sclera above). Visually centred gaze is at about 0.43. eyes_rightleft = 0.5 is centred; eyes_convergence is left at its default.",
+  "neutral": {"eyes_rightleft": 0.5, "eyes_updown": 0.43},
+  "rightleft_per_deg_left": -0.0051,
+  "updown_per_deg_down": 0.0068,
+  "updown_per_deg_up": -0.0045,
+  "limits": {"yaw_deg": 32, "down_deg": 24, "up_deg": 14},
+  "lid_follow": {"per_deg_down": 0.004, "per_deg_up": -0.003}
+}

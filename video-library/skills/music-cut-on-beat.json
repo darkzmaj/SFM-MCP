@@ -1,0 +1,36 @@
+{
+  "id": "music-cut-on-beat",
+  "name": "Cut on musical beat",
+  "description": "PROPOSED. Place shot cuts on detected beat or bar markers of a licensed music track. Not derived from footage; the detection step itself has not been run on any track.",
+  "steps": [
+    "Obtain the track with a licence that permits use in the production.",
+    "Detect beat and bar times with an analysis tool, or mark them by ear in the timeline.",
+    "Snap cuts to every Nth beat, with N chosen per section (for example every bar on verses, every half bar on builds).",
+    "Hold a cut that falls near a musical accent until the accent passes, unless the action requires otherwise."
+  ],
+  "tags": ["music", "editing", "beat", "montage", "rhythm", "proposed"],
+  "parameters": {
+    "schema": "sfm-video-skill/1",
+    "category": "music",
+    "status": "PROPOSED",
+    "confidence": 0.2,
+    "purpose": "Give montages a rhythm the audience can feel.",
+    "applicable_characters": ["any"],
+    "observed_behavior": "none inspected",
+    "required_assets": ["licensed music track (not stored in this repository)", "beat marker list"],
+    "animation_parameters": "n/a",
+    "timing_guidance": "Cut density per section is UNMEASURED.",
+    "camera_lighting": "n/a",
+    "audio_sync_guidance": "Beat markers must come from the audio file. The repository stores only the marker times, never the audio.",
+    "prerequisites": ["licensed track", "beat detection or manual marking"],
+    "known_limitations": ["Beat detection accuracy depends on the track", "No reference montage has been measured"],
+    "related_skills": ["misc-comedic-silence-hold", "comp-music-montage"],
+    "sfm_test_status": "not_run"
+  },
+  "provenance": {
+    "source": "proposed",
+    "reference_video_ids": ["QsMpFrkuQ9g", "ZSQJbA9ZuL0", "CWcY7PFjBYY", "Bv34X90Gn8s", "NZnpbXwlCc4", "jr0sdu3uJFg"],
+    "evidence": []
+  },
+  "created_at": "2026-11-17T00:00:00+00:00"
+}

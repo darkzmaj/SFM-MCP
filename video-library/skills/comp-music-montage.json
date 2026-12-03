@@ -1,0 +1,37 @@
+{
+  "id": "comp-music-montage",
+  "name": "Music-driven montage (composite)",
+  "description": "PROPOSED composite. Cuts shots on beat markers, uses a short silence before a payoff, and adds shake on accent hits. Components are unvalidated.",
+  "steps": [
+    "Obtain the track under a licence that permits the production, and extract beat markers with music-cut-on-beat.",
+    "Assign each shot a beat count and place its cut on the chosen marker.",
+    "Insert a silence before the final payoff shot with misc-comedic-silence-hold.",
+    "Add cine-shake-decay only on accent markers that coincide with a hit."
+  ],
+  "tags": ["composite", "montage", "music", "editing", "proposed"],
+  "parameters": {
+    "schema": "sfm-video-skill/1",
+    "category": "composite",
+    "status": "PROPOSED",
+    "confidence": 0.15,
+    "purpose": "Single workflow for a beat-driven montage.",
+    "applicable_characters": ["any"],
+    "observed_behavior": "none inspected",
+    "required_assets": ["licensed music track (not stored in this repository)", "beat marker list", "shot list"],
+    "animation_parameters": "n/a",
+    "timing_guidance": "Cut density per section is UNMEASURED.",
+    "camera_lighting": "See cine-shake-decay.",
+    "audio_sync_guidance": "All cut times come from the audio file. The repository stores marker times only.",
+    "prerequisites": ["licensed track", "beat markers", "shot list"],
+    "known_limitations": ["Composite inherits component limitations", "Not tested in SFM", "No reference montage has been measured"],
+    "related_skills": ["music-cut-on-beat", "misc-comedic-silence-hold", "cine-shake-decay"],
+    "components": ["music-cut-on-beat", "misc-comedic-silence-hold", "cine-shake-decay"],
+    "sfm_test_status": "not_run"
+  },
+  "provenance": {
+    "source": "composite",
+    "reference_video_ids": ["QsMpFrkuQ9g", "ZSQJbA9ZuL0", "CWcY7PFjBYY", "Bv34X90Gn8s", "NZnpbXwlCc4", "jr0sdu3uJFg"],
+    "evidence": []
+  },
+  "created_at": "2026-11-17T00:00:00+00:00"
+}

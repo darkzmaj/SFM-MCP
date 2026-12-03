@@ -1,0 +1,36 @@
+{
+  "id": "misc-comedic-silence-hold",
+  "name": "Comedic silence before the punchline",
+  "description": "PROPOSED. Hold a short silence and a still frame between a setup and its punchline, so the joke has room to land. Not derived from footage.",
+  "steps": [
+    "Mark the setup's last word and the punchline's first audible word.",
+    "Insert a silence of tunable length between them, with the picture holding a near-still pose.",
+    "Avoid any ambient sound or music swell inside the silence.",
+    "Cut to the reaction at the punchline's onset, not during the silence."
+  ],
+  "tags": ["comedy", "timing", "silence", "pacing", "proposed"],
+  "parameters": {
+    "schema": "sfm-video-skill/1",
+    "category": "misc",
+    "status": "PROPOSED",
+    "confidence": 0.2,
+    "purpose": "Give jokes space and make the punchline register.",
+    "applicable_characters": ["any character delivering a line"],
+    "observed_behavior": "none inspected",
+    "required_assets": ["dialogue audio for setup and punchline"],
+    "animation_parameters": "Near-still pose during the silence; amount of stillness is a proposal.",
+    "timing_guidance": "Silence length is UNMEASURED.",
+    "camera_lighting": "Hold the camera still during the silence.",
+    "audio_sync_guidance": "Remove or duck background audio during the silence.",
+    "prerequisites": ["setup and punchline lines identified"],
+    "known_limitations": ["No comedic timing measured from reference footage", "Length depends on the joke and the audience"],
+    "related_skills": ["voice-line-pause-beats", "music-cut-on-beat"],
+    "sfm_test_status": "not_run"
+  },
+  "provenance": {
+    "source": "proposed",
+    "reference_video_ids": ["ZSQJbA9ZuL0", "CWcY7PFjBYY", "Bv34X90Gn8s", "NZnpbXwlCc4", "jr0sdu3uJFg", "QsMpFrkuQ9g"],
+    "evidence": []
+  },
+  "created_at": "2026-11-17T00:00:00+00:00"
+}

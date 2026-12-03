@@ -1,0 +1,19 @@
+{
+  "format": "sfmc.character.manifest",
+  "formatVersion": 1,
+  "generator": {"name": "SFMC Studio", "version": "1.0.0"},
+  "exportedAt": "2026-11-18T10:00:00Z",
+  "character": {"id": "4b09e5f0-0000-4000-8000-000000000001", "version": 3,
+                "profile": {"name": "Pink Hood Scout", "personality": "Energetic, sarcastic", "voice": "fast, nasal"}},
+  "model": {"typeId": "tf2.scout", "cosmeticClass": "scout", "modelPath": "models/player/scout.mdl", "team": "red", "skin": 0,
+            "bodygroups": {"hat": 1}, "pose": {"id": "reference", "procedural": true}},
+  "cosmetics": [
+    {"uid": "a1", "name": "Bonk Boy", "defindex": 30066, "modelPath": "models/workshop/player/items/scout/bonk_boy/bonk_boy.mdl",
+     "paint": {"defindex": 5051, "name": "Pink as Hell", "rgb": [255, 105, 180]},
+     "transform": {"offset": [0, 0, 0], "rotationDeg": [0, 0, 0], "scale": 1}, "visible": true},
+    {"uid": "a2", "name": "Ghost Hat", "defindex": 99999, "modelPath": "models/player/items/scout/not_installed.mdl",
+     "transform": {"offset": [0, 0, 0], "rotationDeg": [0, 0, 0], "scale": 1}, "visible": true}
+  ],
+  "assets": [{"role": "base-model", "path": "models/player/scout.mdl", "files": [], "availableLocally": true, "origin": "tf2-vpk"}],
+  "dependencies": {"requiresTf2": true, "workshop": []}
+}

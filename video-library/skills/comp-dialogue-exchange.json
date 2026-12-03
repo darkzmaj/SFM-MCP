@@ -1,0 +1,39 @@
+{
+  "id": "comp-dialogue-exchange",
+  "name": "Dialogue exchange (composite)",
+  "description": "PROPOSED composite. Combines staging, pacing, lip-sync, eye contact and reaction skills into one dialogue exchange between two characters. Components are unvalidated.",
+  "steps": [
+    "Apply cine-two-shot-eyeline to block both characters and fix the camera side.",
+    "Split the script into beats with voice-line-pause-beats.",
+    "Key each speaker's mouth with mouth-viseme-set-mapping and mouth-jaw-open-close-transition.",
+    "Set the listener's first reaction with voice-reaction-latency.",
+    "Keep listener gaze on the speaker with anim-eye-target-tracking.",
+    "Cut between single shots only from the fixed side of the line."
+  ],
+  "tags": ["composite", "dialogue", "lip-sync", "staging", "proposed"],
+  "parameters": {
+    "schema": "sfm-video-skill/1",
+    "category": "composite",
+    "status": "PROPOSED",
+    "confidence": 0.15,
+    "purpose": "Single workflow for a two-character dialogue scene.",
+    "applicable_characters": ["any pair of characters"],
+    "observed_behavior": "none inspected",
+    "required_assets": ["dialogue audio for both speakers", "two-character rig"],
+    "animation_parameters": "See component skills.",
+    "timing_guidance": "See component skills. No values validated.",
+    "camera_lighting": "See cine-two-shot-eyeline.",
+    "audio_sync_guidance": "All timing derives from the recorded audio.",
+    "prerequisites": ["all component prerequisites"],
+    "known_limitations": ["Composite inherits every limitation of its components", "Not tested in SFM"],
+    "related_skills": ["cine-two-shot-eyeline", "voice-line-pause-beats", "mouth-viseme-set-mapping", "voice-reaction-latency", "anim-eye-target-tracking"],
+    "components": ["cine-two-shot-eyeline", "voice-line-pause-beats", "mouth-viseme-set-mapping", "mouth-jaw-open-close-transition", "voice-reaction-latency", "anim-eye-target-tracking"],
+    "sfm_test_status": "not_run"
+  },
+  "provenance": {
+    "source": "composite",
+    "reference_video_ids": ["jHgZh4GV9G0", "36lSzUMBJnc", "GLlLQ3LmZWU", "Pmb0APDIIl8"],
+    "evidence": []
+  },
+  "created_at": "2026-11-17T00:00:00+00:00"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "voice-breath-before-long-line",
+  "name": "Breath before a long line",
+  "description": "PROPOSED. Give a visible inhale before a long or emotionally loaded line so the delivery reads as a deliberate choice. Not derived from footage.",
+  "steps": [
+    "Flag lines longer than the character's typical phrase as breath candidates.",
+    "Start a small chest and shoulder rise 2 to 4 frames of the estimated inhale before the first syllable (estimate, to be measured).",
+    "Keep the mouth closed or lightly parted through the inhale.",
+    "Release the breath into the first word; avoid a second, unmotivated breath mid-line."
+  ],
+  "tags": ["voice", "breath", "performance", "proposed"],
+  "parameters": {
+    "schema": "sfm-video-skill/1",
+    "category": "voice",
+    "status": "PROPOSED",
+    "confidence": 0.2,
+    "purpose": "Signal emotional weight and make a line sound prepared rather than read.",
+    "applicable_characters": ["any character with a speaking part"],
+    "observed_behavior": "none inspected",
+    "required_assets": ["recorded dialogue audio", "chest or spine bones or a breath flex, if the rig provides one"],
+    "animation_parameters": "Chest and shoulder rise is a small, unvalidated amount; mouth opens slightly. No amplitude is assumed.",
+    "timing_guidance": "The 2 to 4 frame lead is an estimate and is UNMEASURED.",
+    "camera_lighting": "n/a",
+    "audio_sync_guidance": "The inhale must finish before the first phoneme of the line.",
+    "prerequisites": ["dialogue audio available for timing", "a rig with usable chest or breath controls"],
+    "known_limitations": ["Breath audio itself is not part of this skill", "Rig controls for breathing vary between models"],
+    "related_skills": ["voice-line-pause-beats", "mouth-jaw-open-close-transition"],
+    "sfm_test_status": "not_run"
+  },
+  "provenance": {
+    "source": "proposed",
+    "reference_video_ids": ["jHgZh4GV9G0", "36lSzUMBJnc", "GLlLQ3LmZWU", "Pmb0APDIIl8"],
+    "evidence": []
+  },
+  "created_at": "2026-11-17T00:00:00+00:00"
+}

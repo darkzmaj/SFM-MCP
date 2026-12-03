@@ -1,0 +1,131 @@
+{
+ "Scout": {
+  "bip_hand_R": {
+   "max_frame_step_in": 4.17,
+   "snap_frames": [],
+   "max_speed": 100.1,
+   "max_accel": 2708.4,
+   "median_jerk": 3091.1,
+   "jerk_spike_frames": [
+    84,
+    85,
+    86,
+    87,
+    105,
+    263,
+    264,
+    265,
+    276,
+    278,
+    315,
+    325,
+    331,
+    332,
+    333,
+    351,
+    352,
+    353,
+    380,
+    381
+   ],
+   "frames": 400
+  },
+  "bip_pelvis": {
+   "max_frame_step_in": 0.2,
+   "snap_frames": [],
+   "max_speed": 4.8,
+   "max_accel": 115.2,
+   "median_jerk": 2764.8,
+   "jerk_spike_frames": [],
+   "frames": 400
+  },
+  "bip_hand_L": {
+   "max_frame_step_in": 2.82,
+   "snap_frames": [],
+   "max_speed": 67.8,
+   "max_accel": 703.1,
+   "median_jerk": 2764.8,
+   "jerk_spike_frames": [
+    109,
+    110,
+    111,
+    112,
+    123,
+    125
+   ],
+   "frames": 400
+  },
+  "bip_head": {
+   "max_frame_step_in": 0.62,
+   "snap_frames": [],
+   "max_speed": 14.8,
+   "max_accel": 355.1,
+   "median_jerk": 2394.4,
+   "jerk_spike_frames": [],
+   "frames": 400
+  },
+  "bip_foot_R_slide": {
+   "max_drift_in": 0.0,
+   "mean_drift_in": 0.0
+  },
+  "bip_foot_L_slide": {
+   "max_drift_in": 0.0,
+   "mean_drift_in": 0.0
+  }
+ },
+ "Engineer": {
+  "bip_hand_R": {
+   "max_frame_step_in": 3.59,
+   "snap_frames": [],
+   "max_speed": 86.2,
+   "max_accel": 972.4,
+   "median_jerk": 2764.8,
+   "jerk_spike_frames": [
+    21,
+    198,
+    206,
+    208
+   ],
+   "frames": 400
+  },
+  "bip_pelvis": {
+   "max_frame_step_in": 0.14,
+   "snap_frames": [],
+   "max_speed": 3.4,
+   "max_accel": 81.5,
+   "median_jerk": 1382.4,
+   "jerk_spike_frames": [],
+   "frames": 400
+  },
+  "bip_hand_L": {
+   "max_frame_step_in": 1.16,
+   "snap_frames": [],
+   "max_speed": 27.8,
+   "max_accel": 453.5,
+   "median_jerk": 1955.0,
+   "jerk_spike_frames": [
+    227,
+    228,
+    231
+   ],
+   "frames": 400
+  },
+  "bip_head": {
+   "max_frame_step_in": 0.14,
+   "snap_frames": [],
+   "max_speed": 3.4,
+   "max_accel": 128.8,
+   "median_jerk": 1955.0,
+   "jerk_spike_frames": [],
+   "frames": 400
+  },
+  "bip_foot_R_slide": {
+   "max_drift_in": 0.0,
+   "mean_drift_in": 0.0
+  },
+  "bip_foot_L_slide": {
+   "max_drift_in": 0.0,
+   "mean_drift_in": 0.0
+  }
+ }
+}

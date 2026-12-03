@@ -1,0 +1,495 @@
+{
+  "skills": [
+    {
+      "id": "anim-anticipation-before-action",
+      "name": "Anticipation before an action",
+      "category": "animation",
+      "status": "PROPOSED",
+      "confidence": 0.2,
+      "tags": [
+        "animation",
+        "anticipation",
+        "combat",
+        "action",
+        "proposed"
+      ],
+      "components": [],
+      "related_skills": [
+        "anim-head-turn-with-overshoot",
+        "comp-combat-exchange"
+      ],
+      "reference_video_ids": [
+        "GLlLQ3LmZWU",
+        "Pmb0APDIIl8",
+        "ggzikAPENqg",
+        "ys9gKn1fqro",
+        "E2zw44B7ztU",
+        "QsMpFrkuQ9g"
+      ],
+      "description": "PROPOSED. Add a short counter-motion before a strong action (swing, jump, throw, fire) so the action reads. Not derived from footage."
+    },
+    {
+      "id": "anim-eye-target-tracking",
+      "name": "Eye tracking with a lead",
+      "category": "animation",
+      "status": "PROPOSED",
+      "confidence": 0.2,
+      "tags": [
+        "animation",
+        "eyes",
+        "gaze",
+        "interaction",
+        "proposed"
+      ],
+      "components": [],
+      "related_skills": [
+        "anim-head-turn-with-overshoot",
+        "voice-reaction-latency"
+      ],
+      "reference_video_ids": [
+        "GLlLQ3LmZWU",
+        "Pmb0APDIIl8",
+        "ggzikAPENqg",
+        "ys9gKn1fqro",
+        "E2zw44B7ztU",
+        "QsMpFrkuQ9g"
+      ],
+      "description": "PROPOSED. Aim eyes at a target and let them lead the head slightly, so gaze reads as intentional. Not derived from footage."
+    },
+    {
+      "id": "anim-head-turn-with-overshoot",
+      "name": "Head turn with overshoot",
+      "category": "animation",
+      "status": "PROPOSED",
+      "confidence": 0.2,
+      "tags": [
+        "animation",
+        "head",
+        "turn",
+        "overshoot",
+        "secondary-motion",
+        "proposed"
+      ],
+      "components": [],
+      "related_skills": [
+        "anim-eye-target-tracking",
+        "anim-anticipation-before-action"
+      ],
+      "reference_video_ids": [
+        "GLlLQ3LmZWU",
+        "Pmb0APDIIl8",
+        "ggzikAPENqg",
+        "ys9gKn1fqro",
+        "E2zw44B7ztU",
+        "QsMpFrkuQ9g"
+      ],
+      "description": "PROPOSED. Turn the head toward a new target with a small overshoot and settle, rather than a single linear move. Not derived from footage."
+    },
+    {
+      "id": "anim-idle-weight-shift",
+      "name": "Idle weight shift and breathing",
+      "category": "animation",
+      "status": "PROPOSED",
+      "confidence": 0.2,
+      "tags": [
+        "animation",
+        "idle",
+        "weight",
+        "breathing",
+        "proposed"
+      ],
+      "components": [],
+      "related_skills": [
+        "voice-line-pause-beats",
+        "anim-eye-target-tracking"
+      ],
+      "reference_video_ids": [
+        "GLlLQ3LmZWU",
+        "Pmb0APDIIl8",
+        "ggzikAPENqg",
+        "E2zw44B7ztU"
+      ],
+      "description": "PROPOSED. Give a standing character a low-amplitude idle with periodic weight shifts and breathing so it does not look frozen. Not derived from footage."
+    },
+    {
+      "id": "cine-shake-decay",
+      "name": "Camera shake with decay",
+      "category": "cinematic_vfx",
+      "status": "PROPOSED",
+      "confidence": 0.2,
+      "tags": [
+        "cinematic",
+        "camera",
+        "shake",
+        "impact",
+        "vfx",
+        "proposed"
+      ],
+      "components": [],
+      "related_skills": [
+        "sound-impact-offset-delay",
+        "comp-combat-exchange"
+      ],
+      "reference_video_ids": [
+        "C4cfo0f88Ug",
+        "6aLjwVVNq4s",
+        "apO1Vr3-tiY",
+        "Pmb0APDIIl8",
+        "ys9gKn1fqro",
+        "E2zw44B7ztU",
+        "QsMpFrkuQ9g"
+      ],
+      "description": "PROPOSED. Add a short, decaying camera shake on a hit or explosion so impact registers without obscuring the action. Not derived from footage."
+    },
+    {
+      "id": "cine-two-shot-eyeline",
+      "name": "Two-shot with consistent eyeline",
+      "category": "cinematic_vfx",
+      "status": "PROPOSED",
+      "confidence": 0.2,
+      "tags": [
+        "cinematic",
+        "camera",
+        "staging",
+        "two-shot",
+        "eyeline",
+        "proposed"
+      ],
+      "components": [],
+      "related_skills": [
+        "anim-eye-target-tracking",
+        "comp-dialogue-exchange"
+      ],
+      "reference_video_ids": [
+        "jHgZh4GV9G0",
+        "36lSzUMBJnc",
+        "GLlLQ3LmZWU",
+        "Pmb0APDIIl8",
+        "C4cfo0f88Ug",
+        "6aLjwVVNq4s"
+      ],
+      "description": "PROPOSED. Frame two characters in one shot with a fixed screen-side relationship and matched eyelines, so their interaction reads clearly. Not derived from footage."
+    },
+    {
+      "id": "comp-combat-exchange",
+      "name": "Combat exchange (composite)",
+      "category": "composite",
+      "status": "PROPOSED",
+      "confidence": 0.15,
+      "tags": [
+        "composite",
+        "combat",
+        "impact",
+        "action",
+        "proposed"
+      ],
+      "components": [
+        "anim-anticipation-before-action",
+        "sound-impact-offset-delay",
+        "cine-shake-decay",
+        "anim-head-turn-with-overshoot"
+      ],
+      "related_skills": [
+        "anim-anticipation-before-action",
+        "sound-impact-offset-delay",
+        "cine-shake-decay",
+        "anim-head-turn-with-overshoot"
+      ],
+      "reference_video_ids": [
+        "C4cfo0f88Ug",
+        "6aLjwVVNq4s",
+        "apO1Vr3-tiY",
+        "Pmb0APDIIl8",
+        "ys9gKn1fqro",
+        "E2zw44B7ztU",
+        "QsMpFrkuQ9g"
+      ],
+      "description": "PROPOSED composite. Combines anticipation, head reaction, camera shake and impact sound into one exchange of hits. Components are unvalidated."
+    },
+    {
+      "id": "comp-dialogue-exchange",
+      "name": "Dialogue exchange (composite)",
+      "category": "composite",
+      "status": "PROPOSED",
+      "confidence": 0.15,
+      "tags": [
+        "composite",
+        "dialogue",
+        "lip-sync",
+        "staging",
+        "proposed"
+      ],
+      "components": [
+        "cine-two-shot-eyeline",
+        "voice-line-pause-beats",
+        "mouth-viseme-set-mapping",
+        "mouth-jaw-open-close-transition",
+        "voice-reaction-latency",
+        "anim-eye-target-tracking"
+      ],
+      "related_skills": [
+        "cine-two-shot-eyeline",
+        "voice-line-pause-beats",
+        "mouth-viseme-set-mapping",
+        "voice-reaction-latency",
+        "anim-eye-target-tracking"
+      ],
+      "reference_video_ids": [
+        "jHgZh4GV9G0",
+        "36lSzUMBJnc",
+        "GLlLQ3LmZWU",
+        "Pmb0APDIIl8"
+      ],
+      "description": "PROPOSED composite. Combines staging, pacing, lip-sync, eye contact and reaction skills into one dialogue exchange between two characters. Components are unvalidated."
+    },
+    {
+      "id": "comp-music-montage",
+      "name": "Music-driven montage (composite)",
+      "category": "composite",
+      "status": "PROPOSED",
+      "confidence": 0.15,
+      "tags": [
+        "composite",
+        "montage",
+        "music",
+        "editing",
+        "proposed"
+      ],
+      "components": [
+        "music-cut-on-beat",
+        "misc-comedic-silence-hold",
+        "cine-shake-decay"
+      ],
+      "related_skills": [
+        "music-cut-on-beat",
+        "misc-comedic-silence-hold",
+        "cine-shake-decay"
+      ],
+      "reference_video_ids": [
+        "QsMpFrkuQ9g",
+        "ZSQJbA9ZuL0",
+        "CWcY7PFjBYY",
+        "Bv34X90Gn8s",
+        "NZnpbXwlCc4",
+        "jr0sdu3uJFg"
+      ],
+      "description": "PROPOSED composite. Cuts shots on beat markers, uses a short silence before a payoff, and adds shake on accent hits. Components are unvalidated."
+    },
+    {
+      "id": "misc-comedic-silence-hold",
+      "name": "Comedic silence before the punchline",
+      "category": "misc",
+      "status": "PROPOSED",
+      "confidence": 0.2,
+      "tags": [
+        "comedy",
+        "timing",
+        "silence",
+        "pacing",
+        "proposed"
+      ],
+      "components": [],
+      "related_skills": [
+        "voice-line-pause-beats",
+        "music-cut-on-beat"
+      ],
+      "reference_video_ids": [
+        "ZSQJbA9ZuL0",
+        "CWcY7PFjBYY",
+        "Bv34X90Gn8s",
+        "NZnpbXwlCc4",
+        "jr0sdu3uJFg",
+        "QsMpFrkuQ9g"
+      ],
+      "description": "PROPOSED. Hold a short silence and a still frame between a setup and its punchline, so the joke has room to land. Not derived from footage."
+    },
+    {
+      "id": "mouth-jaw-open-close-transition",
+      "name": "Neutral-to-speaking jaw transition",
+      "category": "mouth",
+      "status": "PROPOSED",
+      "confidence": 0.15,
+      "tags": [
+        "mouth",
+        "jaw",
+        "transition",
+        "interpolation",
+        "proposed"
+      ],
+      "components": [],
+      "related_skills": [
+        "mouth-viseme-set-mapping",
+        "voice-line-pause-beats"
+      ],
+      "reference_video_ids": [
+        "jHgZh4GV9G0",
+        "36lSzUMBJnc",
+        "GLlLQ3LmZWU",
+        "Pmb0APDIIl8"
+      ],
+      "description": "PROPOSED. Ease the jaw from a neutral pose into speech and back, so the mouth does not snap between shapes. Not derived from footage."
+    },
+    {
+      "id": "mouth-viseme-set-mapping",
+      "name": "Viseme set mapping",
+      "category": "mouth",
+      "status": "PROPOSED",
+      "confidence": 0.15,
+      "tags": [
+        "mouth",
+        "lip-sync",
+        "phoneme",
+        "viseme",
+        "proposed"
+      ],
+      "components": [],
+      "related_skills": [
+        "mouth-jaw-open-close-transition",
+        "comp-dialogue-exchange"
+      ],
+      "reference_video_ids": [
+        "jHgZh4GV9G0",
+        "36lSzUMBJnc",
+        "GLlLQ3LmZWU",
+        "Pmb0APDIIl8"
+      ],
+      "description": "PROPOSED. Map speech sounds to a small, fixed set of mouth shapes (visemes) and key them from the audio. Not derived from footage; the mapping below is a generic starting point, not a validated table."
+    },
+    {
+      "id": "music-cut-on-beat",
+      "name": "Cut on musical beat",
+      "category": "music",
+      "status": "PROPOSED",
+      "confidence": 0.2,
+      "tags": [
+        "music",
+        "editing",
+        "beat",
+        "montage",
+        "rhythm",
+        "proposed"
+      ],
+      "components": [],
+      "related_skills": [
+        "misc-comedic-silence-hold",
+        "comp-music-montage"
+      ],
+      "reference_video_ids": [
+        "QsMpFrkuQ9g",
+        "ZSQJbA9ZuL0",
+        "CWcY7PFjBYY",
+        "Bv34X90Gn8s",
+        "NZnpbXwlCc4",
+        "jr0sdu3uJFg"
+      ],
+      "description": "PROPOSED. Place shot cuts on detected beat or bar markers of a licensed music track. Not derived from footage; the detection step itself has not been run on any track."
+    },
+    {
+      "id": "sound-impact-offset-delay",
+      "name": "Impact sound offset",
+      "category": "sound",
+      "status": "PROPOSED",
+      "confidence": 0.2,
+      "tags": [
+        "sound",
+        "impact",
+        "sync",
+        "timing",
+        "sfx",
+        "proposed"
+      ],
+      "components": [],
+      "related_skills": [
+        "cine-shake-decay",
+        "comp-combat-exchange"
+      ],
+      "reference_video_ids": [
+        "ZSQJbA9ZuL0",
+        "CWcY7PFjBYY",
+        "Bv34X90Gn8s",
+        "NZnpbXwlCc4",
+        "jr0sdu3uJFg",
+        "QsMpFrkuQ9g"
+      ],
+      "description": "PROPOSED. Place an impact sound a few frames away from the visual contact when the visual impact is far from the camera, or when the sound should lead for punch. Not derived from footage."
+    },
+    {
+      "id": "voice-breath-before-long-line",
+      "name": "Breath before a long line",
+      "category": "voice",
+      "status": "PROPOSED",
+      "confidence": 0.2,
+      "tags": [
+        "voice",
+        "breath",
+        "performance",
+        "proposed"
+      ],
+      "components": [],
+      "related_skills": [
+        "voice-line-pause-beats",
+        "mouth-jaw-open-close-transition"
+      ],
+      "reference_video_ids": [
+        "jHgZh4GV9G0",
+        "36lSzUMBJnc",
+        "GLlLQ3LmZWU",
+        "Pmb0APDIIl8"
+      ],
+      "description": "PROPOSED. Give a visible inhale before a long or emotionally loaded line so the delivery reads as a deliberate choice. Not derived from footage."
+    },
+    {
+      "id": "voice-line-pause-beats",
+      "name": "Dialogue pause beats",
+      "category": "voice",
+      "status": "PROPOSED",
+      "confidence": 0.2,
+      "tags": [
+        "voice",
+        "pacing",
+        "dialogue",
+        "timing",
+        "proposed"
+      ],
+      "components": [],
+      "related_skills": [
+        "voice-reaction-latency",
+        "comp-dialogue-exchange"
+      ],
+      "reference_video_ids": [
+        "jHgZh4GV9G0",
+        "36lSzUMBJnc",
+        "GLlLQ3LmZWU",
+        "Pmb0APDIIl8"
+      ],
+      "description": "PROPOSED. Split dialogue into beats and place deliberate silences between them so each line lands and reactions can read. Not derived from footage; no reference timing has been measured."
+    },
+    {
+      "id": "voice-reaction-latency",
+      "name": "Reaction latency after a cue",
+      "category": "voice",
+      "status": "PROPOSED",
+      "confidence": 0.2,
+      "tags": [
+        "voice",
+        "reaction",
+        "timing",
+        "interaction",
+        "proposed"
+      ],
+      "components": [],
+      "related_skills": [
+        "voice-line-pause-beats",
+        "anim-eye-target-tracking",
+        "comp-dialogue-exchange"
+      ],
+      "reference_video_ids": [
+        "jHgZh4GV9G0",
+        "36lSzUMBJnc",
+        "GLlLQ3LmZWU",
+        "Pmb0APDIIl8"
+      ],
+      "description": "PROPOSED. Delay a listener's visible reaction by a short, character-dependent interval after the cue line ends. Not derived from footage; the interval is unmeasured."
+    }
+  ]
+}

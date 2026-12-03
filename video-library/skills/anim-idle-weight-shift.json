@@ -1,0 +1,36 @@
+{
+  "id": "anim-idle-weight-shift",
+  "name": "Idle weight shift and breathing",
+  "description": "PROPOSED. Give a standing character a low-amplitude idle with periodic weight shifts and breathing so it does not look frozen. Not derived from footage.",
+  "steps": [
+    "Key a weight shift between the two feet at a slow, irregular interval.",
+    "Let the pelvis and spine follow the weight shift with a small lag.",
+    "Add a slow breathing cycle on the chest, with a different period from the weight shift.",
+    "Vary the amplitude across the loop so repetition is not visible."
+  ],
+  "tags": ["animation", "idle", "weight", "breathing", "proposed"],
+  "parameters": {
+    "schema": "sfm-video-skill/1",
+    "category": "animation",
+    "status": "PROPOSED",
+    "confidence": 0.2,
+    "purpose": "Keep standing characters alive during dialogue and waits.",
+    "applicable_characters": ["any standing character"],
+    "observed_behavior": "none inspected",
+    "required_assets": ["full-body rig with pelvis, spine and foot controls"],
+    "animation_parameters": "Shift amplitude and breathing period are UNMEASURED. Keep amplitudes small and vary them.",
+    "timing_guidance": "Use non-matching periods for weight and breath so the loop is not obvious. Specific values are not validated.",
+    "camera_lighting": "n/a",
+    "audio_sync_guidance": "Avoid large weight shifts during a line; put them in gaps.",
+    "prerequisites": ["full-body rig"],
+    "known_limitations": ["No reference cycle has been measured", "Small amplitudes can be lost at distant camera framings"],
+    "related_skills": ["voice-line-pause-beats", "anim-eye-target-tracking"],
+    "sfm_test_status": "not_run"
+  },
+  "provenance": {
+    "source": "proposed",
+    "reference_video_ids": ["GLlLQ3LmZWU", "Pmb0APDIIl8", "ggzikAPENqg", "E2zw44B7ztU"],
+    "evidence": []
+  },
+  "created_at": "2026-11-17T00:00:00+00:00"
+}

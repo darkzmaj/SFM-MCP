@@ -1,0 +1,36 @@
+{
+  "id": "sound-impact-offset-delay",
+  "name": "Impact sound offset",
+  "description": "PROPOSED. Place an impact sound a few frames away from the visual contact when the visual impact is far from the camera, or when the sound should lead for punch. Not derived from footage.",
+  "steps": [
+    "Mark the visual contact frame on the action.",
+    "Decide whether the sound should sit on contact, lead it slightly for punch, or lag it for distance.",
+    "Set the sound onset relative to the contact frame; keep the offset as a single, editable number.",
+    "Check the result in playback at the intended framing, not only in the raw timeline."
+  ],
+  "tags": ["sound", "impact", "sync", "timing", "sfx", "proposed"],
+  "parameters": {
+    "schema": "sfm-video-skill/1",
+    "category": "sound",
+    "status": "PROPOSED",
+    "confidence": 0.2,
+    "purpose": "Make impacts feel synchronized or deliberately offset.",
+    "applicable_characters": ["any character in a physical impact"],
+    "observed_behavior": "none inspected",
+    "required_assets": ["impact sound effect with rights cleared", "contact frame identified"],
+    "animation_parameters": "n/a",
+    "timing_guidance": "Offset value is UNMEASURED. Lead or lag direction is a proposal.",
+    "camera_lighting": "n/a",
+    "audio_sync_guidance": "Align to the visual contact frame and check against the waveform of the sound file.",
+    "prerequisites": ["contact frame defined", "sound file available"],
+    "known_limitations": ["No reference offset has been measured", "Distance-based lag is a theory, not confirmed"],
+    "related_skills": ["cine-shake-decay", "comp-combat-exchange"],
+    "sfm_test_status": "not_run"
+  },
+  "provenance": {
+    "source": "proposed",
+    "reference_video_ids": ["ZSQJbA9ZuL0", "CWcY7PFjBYY", "Bv34X90Gn8s", "NZnpbXwlCc4", "jr0sdu3uJFg", "QsMpFrkuQ9g"],
+    "evidence": []
+  },
+  "created_at": "2026-11-17T00:00:00+00:00"
+}

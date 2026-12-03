@@ -1,0 +1,36 @@
+{
+  "id": "cine-two-shot-eyeline",
+  "name": "Two-shot with consistent eyeline",
+  "description": "PROPOSED. Frame two characters in one shot with a fixed screen-side relationship and matched eyelines, so their interaction reads clearly. Not derived from footage.",
+  "steps": [
+    "Choose a camera side of the line between the two characters and keep it for the whole exchange.",
+    "Place both characters so their eyelines cross the frame centre without crossing each other.",
+    "Set the lens so both faces fit with some headroom; keep both eyes in the upper third where possible.",
+    "Cut to single shots only from the same side of the line."
+  ],
+  "tags": ["cinematic", "camera", "staging", "two-shot", "eyeline", "proposed"],
+  "parameters": {
+    "schema": "sfm-video-skill/1",
+    "category": "cinematic_vfx",
+    "status": "PROPOSED",
+    "confidence": 0.2,
+    "purpose": "Keep spatial relationships readable across a dialogue exchange.",
+    "applicable_characters": ["any two characters in dialogue"],
+    "observed_behavior": "none inspected",
+    "required_assets": ["two characters in the scene", "camera with adjustable position and lens"],
+    "animation_parameters": "n/a",
+    "timing_guidance": "n/a",
+    "camera_lighting": "Lens length and framing values are UNSPECIFIED. The side-of-line rule is a standard staging convention and is not confirmed from the reference videos.",
+    "audio_sync_guidance": "Cut on speaker change where possible.",
+    "prerequisites": ["blocking for both characters decided"],
+    "known_limitations": ["Side-of-line convention not checked against footage", "Breaks down when a character moves across the line"],
+    "related_skills": ["anim-eye-target-tracking", "comp-dialogue-exchange"],
+    "sfm_test_status": "not_run"
+  },
+  "provenance": {
+    "source": "proposed",
+    "reference_video_ids": ["jHgZh4GV9G0", "36lSzUMBJnc", "GLlLQ3LmZWU", "Pmb0APDIIl8", "C4cfo0f88Ug", "6aLjwVVNq4s"],
+    "evidence": []
+  },
+  "created_at": "2026-11-17T00:00:00+00:00"
+}

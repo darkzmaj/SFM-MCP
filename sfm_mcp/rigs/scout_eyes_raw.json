@@ -1,0 +1,146 @@
+{
+ "class": "scout",
+ "neutral": {
+  "R_eye_img_left": null,
+  "L_eye_img_right": null
+ },
+ "rightleft": [
+  {
+   "value": 0.2,
+   "R_eye_img_left": {
+    "cx": 43.9051724137931,
+    "cy": 58.18103448275862,
+    "area": 116,
+    "width": 106
+   },
+   "L_eye_img_right": {
+    "cx": 18.699074074074073,
+    "cy": 68.3425925925926,
+    "area": 216,
+    "width": 96
+   }
+  },
+  {
+   "value": 0.3,
+   "R_eye_img_left": {
+    "cx": 44.75,
+    "cy": 60.25,
+    "area": 80,
+    "width": 101
+   },
+   "L_eye_img_right": {
+    "cx": 20.753246753246753,
+    "cy": 68.11688311688312,
+    "area": 154,
+    "width": 98
+   }
+  },
+  {
+   "value": 0.4,
+   "R_eye_img_left": null,
+   "L_eye_img_right": {
+    "cx": 34.88235294117647,
+    "cy": 75.02941176470588,
+    "area": 34,
+    "width": 82
+   }
+  },
+  {
+   "value": 0.5,
+   "R_eye_img_left": null,
+   "L_eye_img_right": null
+  },
+  {
+   "value": 0.6,
+   "R_eye_img_left": null,
+   "L_eye_img_right": null
+  },
+  {
+   "value": 0.7,
+   "R_eye_img_left": {
+    "cx": 136.64,
+    "cy": 73.24,
+    "area": 50,
+    "width": 93
+   },
+   "L_eye_img_right": null
+  },
+  {
+   "value": 0.8,
+   "R_eye_img_left": {
+    "cx": 138.27567567567567,
+    "cy": 73.6972972972973,
+    "area": 185,
+    "width": 93
+   },
+   "L_eye_img_right": null
+  }
+ ],
+ "updown": [
+  {
+   "value": 0.3,
+   "R_eye_img_left": {
+    "cx": 88.23030303030303,
+    "cy": 41.11818181818182,
+    "area": 330,
+    "width": 69
+   },
+   "L_eye_img_right": {
+    "cx": 72.72818791946308,
+    "cy": 40.63758389261745,
+    "area": 298,
+    "width": 61
+   }
+  },
+  {
+   "value": 0.4,
+   "R_eye_img_left": {
+    "cx": 95.975,
+    "cy": 68.184375,
+    "area": 960,
+    "width": 63
+   },
+   "L_eye_img_right": {
+    "cx": 75.01470588235294,
+    "cy": 67.47850678733032,
+    "area": 884,
+    "width": 64
+   }
+  },
+  {
+   "value": 0.45,
+   "R_eye_img_left": {
+    "cx": 91.13071895424837,
+    "cy": 70.98692810457516,
+    "area": 306,
+    "width": 63
+   },
+   "L_eye_img_right": {
+    "cx": 72.45454545454545,
+    "cy": 70.98106060606061,
+    "area": 264,
+    "width": 64
+   }
+  },
+  {
+   "value": 0.5,
+   "R_eye_img_left": null,
+   "L_eye_img_right": null
+  },
+  {
+   "value": 0.55,
+   "R_eye_img_left": null,
+   "L_eye_img_right": null
+  },
+  {
+   "value": 0.6,
+   "R_eye_img_left": null,
+   "L_eye_img_right": null
+  },
+  {
+   "value": 0.7,
+   "R_eye_img_left": null,
+   "L_eye_img_right": null
+  }
+ ]
+}

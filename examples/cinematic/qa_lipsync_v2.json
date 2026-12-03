@@ -1,0 +1,47 @@
+[
+ {
+  "line": 0,
+  "speaker": "engineer",
+  "text": "Evenin', son. You lost?",
+  "best_lag_frames": 1,
+  "correlation": 0.694,
+  "correlation_at_zero": 0.647,
+  "frames": 59
+ },
+ {
+  "line": 1,
+  "speaker": "scout",
+  "text": "Lost? Pfft. I'm checkin' if this bridge holds.",
+  "best_lag_frames": -1,
+  "correlation": 0.565,
+  "correlation_at_zero": 0.526,
+  "frames": 105
+ },
+ {
+  "line": 2,
+  "speaker": "engineer",
+  "text": "Holds fine. Till somebody pushes it.",
+  "best_lag_frames": -2,
+  "correlation": 0.615,
+  "correlation_at_zero": 0.349,
+  "frames": 62
+ },
+ {
+  "line": 3,
+  "speaker": "scout",
+  "text": "Ha! Then I'll walk real slow.",
+  "best_lag_frames": 0,
+  "correlation": 0.557,
+  "correlation_at_zero": 0.557,
+  "frames": 69
+ },
+ {
+  "line": 4,
+  "speaker": "engineer",
+  "text": "Smart boy.",
+  "best_lag_frames": -1,
+  "correlation": 0.852,
+  "correlation_at_zero": 0.632,
+  "frames": 30
+ }
+]

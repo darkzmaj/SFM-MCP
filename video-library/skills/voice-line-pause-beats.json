@@ -1,0 +1,36 @@
+{
+  "id": "voice-line-pause-beats",
+  "name": "Dialogue pause beats",
+  "description": "PROPOSED. Split dialogue into beats and place deliberate silences between them so each line lands and reactions can read. Not derived from footage; no reference timing has been measured.",
+  "steps": [
+    "Split the line script into beats at punctuation and at each change of thought.",
+    "Measure each recorded line's duration from the audio file, not from the written script.",
+    "Insert a silent gap after each beat. Start from the measured line duration times a tunable factor, then adjust by eye in the timeline.",
+    "Hold the speaker's mouth closed and the listener's reaction inside the gap."
+  ],
+  "tags": ["voice", "pacing", "dialogue", "timing", "proposed"],
+  "parameters": {
+    "schema": "sfm-video-skill/1",
+    "category": "voice",
+    "status": "PROPOSED",
+    "confidence": 0.2,
+    "purpose": "Make dialogue readable and give listener reactions room to land.",
+    "applicable_characters": ["any TF2 character with a recorded voice line"],
+    "observed_behavior": "none inspected",
+    "required_assets": ["recorded dialogue audio with rights cleared", "audio track in the SFM scene"],
+    "animation_parameters": "Speaker mouth and head stay in a neutral pose through the gap. No numeric value is assumed.",
+    "timing_guidance": "Gap length is UNMEASURED. Derive it from reference footage before relying on it.",
+    "camera_lighting": "n/a",
+    "audio_sync_guidance": "Place gaps against the audio waveform, not against script timecodes.",
+    "prerequisites": ["audio imported into the scene", "dialogue split into beats"],
+    "known_limitations": ["Gap factor is an unvalidated guess", "Requires audio analysis that has not been run on any reference video"],
+    "related_skills": ["voice-reaction-latency", "comp-dialogue-exchange"],
+    "sfm_test_status": "not_run"
+  },
+  "provenance": {
+    "source": "proposed",
+    "reference_video_ids": ["jHgZh4GV9G0", "36lSzUMBJnc", "GLlLQ3LmZWU", "Pmb0APDIIl8"],
+    "evidence": []
+  },
+  "created_at": "2026-11-17T00:00:00+00:00"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "comp-combat-exchange",
+  "name": "Combat exchange (composite)",
+  "description": "PROPOSED composite. Combines anticipation, head reaction, camera shake and impact sound into one exchange of hits. Components are unvalidated.",
+  "steps": [
+    "Key the attacker's wind-up and strike with anim-anticipation-before-action.",
+    "Place the impact frame and sound with sound-impact-offset-delay.",
+    "Add cine-shake-decay on the camera at the impact frame.",
+    "Key the defender's reaction with anim-head-turn-with-overshoot, starting on contact.",
+    "Keep both characters readable in one frame before and after the impact."
+  ],
+  "tags": ["composite", "combat", "impact", "action", "proposed"],
+  "parameters": {
+    "schema": "sfm-video-skill/1",
+    "category": "composite",
+    "status": "PROPOSED",
+    "confidence": 0.15,
+    "purpose": "Single workflow for a hit and reaction.",
+    "applicable_characters": ["any pair of combatants"],
+    "observed_behavior": "none inspected",
+    "required_assets": ["two character rigs", "impact sound effect with rights cleared"],
+    "animation_parameters": "See component skills.",
+    "timing_guidance": "See component skills. No values validated.",
+    "camera_lighting": "See cine-shake-decay.",
+    "audio_sync_guidance": "Impact sound timing is set by sound-impact-offset-delay.",
+    "prerequisites": ["contact frame defined", "all component prerequisites"],
+    "known_limitations": ["Composite inherits every limitation of its components", "Not tested in SFM"],
+    "related_skills": ["anim-anticipation-before-action", "sound-impact-offset-delay", "cine-shake-decay", "anim-head-turn-with-overshoot"],
+    "components": ["anim-anticipation-before-action", "sound-impact-offset-delay", "cine-shake-decay", "anim-head-turn-with-overshoot"],
+    "sfm_test_status": "not_run"
+  },
+  "provenance": {
+    "source": "composite",
+    "reference_video_ids": ["C4cfo0f88Ug", "6aLjwVVNq4s", "apO1Vr3-tiY", "Pmb0APDIIl8", "ys9gKn1fqro", "E2zw44B7ztU", "QsMpFrkuQ9g"],
+    "evidence": []
+  },
+  "created_at": "2026-11-17T00:00:00+00:00"
+}

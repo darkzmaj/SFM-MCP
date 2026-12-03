@@ -1,0 +1,36 @@
+{
+  "id": "anim-eye-target-tracking",
+  "name": "Eye tracking with a lead",
+  "description": "PROPOSED. Aim eyes at a target and let them lead the head slightly, so gaze reads as intentional. Not derived from footage.",
+  "steps": [
+    "Parent or constrain the eye aim to the target's position.",
+    "Move the eyes first on a new target, then bring the head in after a short delay.",
+    "Hold gaze on the target during the target's speech.",
+    "Add a small, irregular saccade offset so the gaze does not look locked."
+  ],
+  "tags": ["animation", "eyes", "gaze", "interaction", "proposed"],
+  "parameters": {
+    "schema": "sfm-video-skill/1",
+    "category": "animation",
+    "status": "PROPOSED",
+    "confidence": 0.2,
+    "purpose": "Show who a character is paying attention to.",
+    "applicable_characters": ["any character with eye controls"],
+    "observed_behavior": "none inspected",
+    "required_assets": ["eye aim controls", "head control"],
+    "animation_parameters": "Eye-to-head lead delay and saccade size are UNMEASURED.",
+    "timing_guidance": "Eyes lead the head; the delay is a proposal and is not validated.",
+    "camera_lighting": "n/a",
+    "audio_sync_guidance": "Switch gaze targets on the speaker change, not mid-word.",
+    "prerequisites": ["eye aim controls", "target object or bone in the scene"],
+    "known_limitations": ["Eye-aim support differs between models", "Tracking a moving target needs keys or constraints"],
+    "related_skills": ["anim-head-turn-with-overshoot", "voice-reaction-latency"],
+    "sfm_test_status": "not_run"
+  },
+  "provenance": {
+    "source": "proposed",
+    "reference_video_ids": ["GLlLQ3LmZWU", "Pmb0APDIIl8", "ggzikAPENqg", "ys9gKn1fqro", "E2zw44B7ztU", "QsMpFrkuQ9g"],
+    "evidence": []
+  },
+  "created_at": "2026-11-17T00:00:00+00:00"
+}
